@@ -1,20 +1,32 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Спутник Букинист — новая версия
 
-# Run and deploy your AI Studio app
+Новая версия сайта букинистического магазина **«Спутник»** и аукционного дома
+**Gagarinsquare**. Пока в работе: интерфейс и контент готовятся к публикации.
 
-This contains everything you need to run your app locally.
+## Что внутри
 
-View your app in AI Studio: https://ai.studio/apps/83058bed-90fb-4a2e-92fc-290d44b167e5
+- React + Vite + TypeScript;
+- каталог книг и рубрики (`data/books.ts`, `data/rubrics.ts`);
+- блоки об аукционе, услугах и контактах;
+- AI-помощник по оценке (`services/geminiService.ts`).
 
-## Run Locally
+## Запуск
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+npm run dev
+```
 
+Сборка:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm run build
+```
+
+## Статус
+
+- [x] структура и основные блоки;
+- [x] каталог и данные;
+- [ ] публикация и домен — после финальной вычитки.
+
+Домен и CNAME добавим при деплое; пока сайт не опубликован.
